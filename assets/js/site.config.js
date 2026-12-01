@@ -29,8 +29,8 @@
 
 window.SITE = {
   "name":        "Francesco Lauriola",
-  "role":        "UX Designer",
-  "roleInProse": "UX designer",
-  "lastEdit":    "11/2026",
+  "role":        "Senior UX Designer",
+  "roleInProse": "senior UX designer",
+  "lastEdit":    "12/2026",
   "careerStart": "2021-09"
 };
